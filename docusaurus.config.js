@@ -101,7 +101,6 @@ const config = {
           { to: '/docs/', label: '课栈', position: 'left' },
           { to: '/docs/undergraduate/', label: '本科生院', position: 'left' },
           { to: '/docs/postgraduate/', label: '研究生院', position: 'left' },
-
           {
             href: 'https://github.com/BetterECNU/SharedCourses',
             label: 'GitHub',
