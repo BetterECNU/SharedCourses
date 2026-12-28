@@ -1,5 +1,5 @@
 ---
-title: 形式化语言与自动机理论
+title: 形式化方法
 course_code: SE3306
 ---
 
